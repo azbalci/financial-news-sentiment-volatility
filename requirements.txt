@@ -1,0 +1,21 @@
+# Python 3.10.18
+# Third-party packages imported by notebooks/01-06.
+
+# Data / numerics
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+
+# Econometrics (GARCH, HAR)
+arch==8.0.0
+statsmodels==0.14.6
+
+# Data sources
+wrds==3.5.0
+yfinance==1.5.2
+
+# LLM sentiment scoring
+anthropic==0.121.0
+
+# Plotting
+matplotlib==3.10.9
