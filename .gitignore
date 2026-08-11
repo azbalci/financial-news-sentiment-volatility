@@ -1,3 +1,10 @@
 PROJECT_ROADMAP.md
 .claude/
-data/
+data/04_sentiment_pilot/pilot_llm_scores_claude-haiku-4-5-20251001.csv
+data/04_sentiment_pilot/pilot_llm_scores_claude-haiku-4-5.csv
+data/04_sentiment_pilot/pilot_labels_done.csv
+data/04_sentiment_pilot/pilot_labels_template.csv
+data/04_sentiment_pilot/pilot_sample_200.csv
+data/05_sentiment_scoring/sentiment_scored_headlines.csv
+data/05_sentiment_scoring/sentiment_scores.csv
+data/05_sentiment_scoring/headlines_to_score.csv

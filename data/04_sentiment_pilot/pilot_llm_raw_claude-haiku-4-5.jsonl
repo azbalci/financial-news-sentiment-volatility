@@ -1,0 +1,200 @@
+{"id": 1, "prompt": "Commodity: Sugar. Headline: Sugar Prices Supported by Brazilian Real Strength", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 2, "prompt": "Commodity: Sugar. Headline: GAWU has steadfastly supported mechanization of the sugar industry", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 3, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 4, "prompt": "Commodity: Coffee. Headline: Liberica Coffee Beans Market by Top Manufacturers with Production, Price, Revenue (value) and Market Share to 2023", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 5, "prompt": "Commodity: Coffee. Headline: EXPLAINER: Why coffee could cost more at groceries, cafes", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 6, "prompt": "Commodity: Coffee. Headline: Pabst Blue Ribbon Wants to Wake You Up With 'Hard Coffee'", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 7, "prompt": "Commodity: Cocoa. Headline: Mars Incorporated and Nature Source Improved Plants (NSIP) Join Forces to Accelerate the Development of New Cacao Varieties with Higher Yield, Increased Disease Resistance and Improved Quality", "response": {"type": "fundamental", "sentiment": 0.5, "confidence": 0.75}}
+{"id": 8, "prompt": "Commodity: Sugar. Headline: Baltimore sugar plant works to recover after bad harvests", "response": {"type": "fundamental", "sentiment": -0.4, "confidence": 0.75}}
+{"id": 9, "prompt": "Commodity: Sugar. Headline: World eyes India's sugar output as Centre tightens screws on traders", "response": {"type": "fundamental", "sentiment": -0.6, "confidence": 0.75}}
+{"id": 10, "prompt": "Commodity: Cocoa. Headline: Brazil Cocoa Weather - Jun 24", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 11, "prompt": "Commodity: Sugar. Headline: ICE Europe Coffee,Cocoa,Sugar Volume and Open Interest - Mar 28", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 12, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 13, "prompt": "Commodity: Coffee. Headline: Best Coffee Grinders for Cold Brew Lovers", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 14, "prompt": "Commodity: Cocoa. Headline: Cocoa sinks to multi-month lows as West African supply outlook improves", "response": {"type": "fundamental", "sentiment": -0.6, "confidence": 0.95}}
+{"id": 15, "prompt": "Commodity: Cotton. Headline: Kavitha Seeks Relaxation In Cotton Moisture Norms", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 16, "prompt": "Commodity: Sugar. Headline: Senate move on sugar liberalization lauded", "response": {"type": "fundamental", "sentiment": 0.3, "confidence": 0.6}}
+{"id": 17, "prompt": "Commodity: Cocoa. Headline: CFTC Commitments: ICE Cocoa Futures/Options - Feb 14", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 18, "prompt": "Commodity: Robusta Coffee. Headline: ICE Europe Robusta Coffee Close - Apr 8", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 19, "prompt": "Commodity: Cocoa. Headline: ICCO Cocoa Daily Price - Jul 5", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 20, "prompt": "Commodity: Coffee. Headline: Sneaker-themed NW Portland coffee shop to close after 10 years", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 21, "prompt": "Commodity: Sugar. Headline: A social media message about sugar - and consequences", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 22, "prompt": "Commodity: Coffee. Headline: The top 18 roasters in America ranked, according to the US Coffee Championships", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 23, "prompt": "Commodity: Sugar. Headline: ICE Europe White Sugar Close - Aug 1", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 24, "prompt": "Commodity: Sugar. Headline: Sugar futures close higher", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 25, "prompt": "Commodity: Cotton. Headline: DTN Cotton Open: Nervously Higher on Russia, Fed", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 26, "prompt": "Commodity: Sugar. Headline: Exclusive - Indian Mills Sign Sugar Export Deals Without Government Sweetener", "response": {"type": "fundamental", "sentiment": -0.6, "confidence": 0.85}}
+{"id": 27, "prompt": "Commodity: Cotton. Headline: U.S. Export Sales: Net Sales For Cotton - Feb 13", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 28, "prompt": "Commodity: Cocoa. Headline: ICE Futures U.S. Cocoa Settlements - Apr 8", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 29, "prompt": "Commodity: Cocoa. Headline: Chocolate: Cocoa price hits record high as El Ni\u00f1o hurts crops", "response": {"type": "fundamental", "sentiment": 0.8, "confidence": 0.9}}
+{"id": 30, "prompt": "Commodity: Coffee. Headline: AGS WEEK AHEAD: Agriculturals Fall Sharply Amid Risk-Off Mood; Coffee Pressured by Strong Brazilian Supply", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 31, "prompt": "Commodity: Sugar. Headline: Philippine leader threatens to fire officials in sugar mess", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 32, "prompt": "Commodity: Coffee. Headline: How Trump's tariffs may make your coffee more expensive", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 33, "prompt": "Commodity: Cocoa. Headline: ICE Cocoa Warehouse Stocks +2,559 at 3,234,396 Bags", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 34, "prompt": "Commodity: Cocoa. Headline: ICE Cocoa Warehouse Stocks at +27,924 at 3,955,876 Bags", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 35, "prompt": "Commodity: Coffee. Headline: International Coffee Organization Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 36, "prompt": "Commodity: Cotton. Headline: USDA Crop Progress: Cotton Condition/Progress-Aug 15", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 37, "prompt": "Commodity: Cotton. Headline: Cotton growers in Punjab are being 'exploited', says Sukhbir Singh Badal", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 38, "prompt": "Commodity: Coffee. Headline: Finns drinking coffee regardless of cost", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 39, "prompt": "Commodity: Cotton. Headline: Recent rain helps Australian cotton growers after dry spell", "response": {"type": "fundamental", "sentiment": -0.4, "confidence": 0.85}}
+{"id": 40, "prompt": "Commodity: Cotton. Headline: CFTC Disaggregated Commitments: ICE U.S. Cotton Futs/Opts", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 41, "prompt": "Commodity: Cotton. Headline: U.S. Southwest Cotton Weather - Dec 1", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 42, "prompt": "Commodity: Coffee. Headline: Nespresso Launches 'Reviving Origins' Program to Help Revitalize Coffee Regions Under Threat", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 43, "prompt": "Commodity: Coffee. Headline: Trace the Journey of Your Coffee from Crop to Cup with Ethical Bean", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 44, "prompt": "Commodity: Coffee. Headline: Bowling Green coffee company announces new sustainability project", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 45, "prompt": "Commodity: Sugar. Headline: Sugar Calendar - 2020 Futures, Options Dates - Aug 11", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 46, "prompt": "Commodity: Cocoa. Headline: ICE Europe Coffee,Cocoa,Sugar Volume and Open Interest - May 3", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 47, "prompt": "Commodity: Sugar. Headline: Sugar Prices Pressured as Frost Risks in Brazil Subside", "response": {"type": "fundamental", "sentiment": -0.5, "confidence": 0.85}}
+{"id": 48, "prompt": "Commodity: Sugar. Headline: Indian Inventories Weigh on Refined Sugar Premium -- Market Talk", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 49, "prompt": "Commodity: Sugar. Headline: Sugar Calendar - 2020 Futures, Options Dates - Mar 5", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 50, "prompt": "Commodity: Sugar. Headline: CFTC Disaggregated Commitments: ICE U.S. Sugar 11 Futures", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 51, "prompt": "Commodity: Cotton. Headline: USDA Loan Activity: Wheat, Corn, Soybeans, Cotton-Feb 15", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 52, "prompt": "Commodity: Cotton. Headline: Former Soviet Union Cotton Weather - Mar 1", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 53, "prompt": "Commodity: Coffee. Headline: Akamai Coffee Co. Named Best Coffee Shop and Coffee Roaster on Maui", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 54, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 55, "prompt": "Commodity: Sugar. Headline: Exploring Glyoxalase Strategies for Managing Sugar-Induced Chronic Diseases", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 56, "prompt": "Commodity: Sugar. Headline: 2023, Coconut Sugar Market Size | 2030", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 57, "prompt": "Commodity: Sugar. Headline: Big speculative bet on raw sugar seen spurring production", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 58, "prompt": "Commodity: Sugar. Headline: This Quezon City shop makes 3-cheese sugar donuts", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 59, "prompt": "Commodity: Sugar. Headline: Anwar: Let's control our sugar intake to save our country", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 60, "prompt": "Commodity: Cotton. Headline: ICE Futures U.S. Cotton Close - Apr 11", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 61, "prompt": "Commodity: Sugar. Headline: Raw Sugar Living Launches 'Raw Men' Personal Care Line in Target", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 62, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 63, "prompt": "Commodity: Sugar. Headline: ICE Europe White Sugar Close - May 11", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 64, "prompt": "Commodity: Coffee. Headline: 6 Easy Ways To Make Your Morning Coffee Boujee", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 65, "prompt": "Commodity: Cotton. Headline: DTN Cotton Close: Market Has Spectacular Session", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 66, "prompt": "Commodity: Cotton. Headline: Crop Progress: U.S. Cotton 8% Harvested; 7 Yr Ago, 6 Avg", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 67, "prompt": "Commodity: Coffee. Headline: Southeast Asia Coffee Weather - May 30", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 68, "prompt": "Commodity: Coffee. Headline: Coffee Market Report 2021 - Global $100+ Billion Market Growth, Trends, COVID-19 Impacts, and Forecasts to 2026 - ResearchAndMarkets.com", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 69, "prompt": "Commodity: Cocoa. Headline: Rich cocoa prices hitting shoppers with bitter chocolate costs as Easter approaches", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 70, "prompt": "Commodity: Cocoa. Headline: Hershey to raise chocolate prices as cocoa costs soar", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 71, "prompt": "Commodity: Cotton. Headline: Global CY 2024-25 cotton production to rise by over 1.2 mn bales: USDA", "response": {"type": "fundamental", "sentiment": -0.4, "confidence": 0.95}}
+{"id": 72, "prompt": "Commodity: Coffee. Headline: 6 Hyped Coffee Trends Throughout The Years", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 73, "prompt": "Commodity: Sugar. Headline: Sugar Prices Fall Sharply on Forecasts for Rain in Brazil's Center-South", "response": {"type": "fundamental", "sentiment": -0.6, "confidence": 0.85}}
+{"id": 74, "prompt": "Commodity: Cotton. Headline: U.S. Southeast Cotton Weather - Dec 13", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 75, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 76, "prompt": "Commodity: Cotton. Headline: Cotton Extending Strength to Friday Morning", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 77, "prompt": "Commodity: Cocoa. Headline: Britain Cocoa Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 78, "prompt": "Commodity: Coffee. Headline: ICE Europe Coffee,Cocoa,Sugar Volume and Open Interest - Apr 24", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 79, "prompt": "Commodity: Sugar. Headline: How to reduce your kids' sugar consumption this Halloween - and why it's so important", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 80, "prompt": "Commodity: Coffee. Headline: Brazilian coffee company to launch a digital coin backed by coffee supplies - AMBCrypto", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 81, "prompt": "Commodity: Cotton. Headline: Cotton sowing registers significant increase in South Punjab", "response": {"type": "fundamental", "sentiment": -0.5, "confidence": 0.85}}
+{"id": 82, "prompt": "Commodity: Coffee. Headline: Why the price of coffee is rising, despite falling bean prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 83, "prompt": "Commodity: Coffee. Headline: ICE-EU Coffee Gradings, Tenders - Feb 18", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 84, "prompt": "Commodity: Coffee. Headline: Coffee Friend CEO Aurimas Vainauskas: We Stand for Great Coffee at Home and at Work", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 85, "prompt": "Commodity: Sugar. Headline: Guyana's coastline provides a very conducive environment for aquaculture superseding sugar cane", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 86, "prompt": "Commodity: Sugar. Headline: Food Firms Go All In on Reduced-Sugar Chocolate in 2019", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 87, "prompt": "Commodity: Sugar. Headline: Sugar futures close higher", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 88, "prompt": "Commodity: Coffee. Headline: KONA EARTH SPICES IT UP WITH NEW KONA COFFEE MEAT RUB", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 89, "prompt": "Commodity: Coffee. Headline: Introducing Operator Coffee's Premium Coffee Beans", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 90, "prompt": "Commodity: Coffee. Headline: German newspaper highlights climate change impact on Vietnamese coffee growers", "response": {"type": "fundamental", "sentiment": 0.6, "confidence": 0.75}}
+{"id": 91, "prompt": "Commodity: Coffee. Headline: ICE Futures U.S. Coffee Settlements - Aug 25", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 92, "prompt": "Commodity: Sugar. Headline: Sugar prices increase despite price control efforts", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 93, "prompt": "Commodity: Coffee. Headline: Coffee Closes Higher on Dry Conditions in Brazil and Vietnam", "response": {"type": "fundamental", "sentiment": 0.6, "confidence": 0.85}}
+{"id": 94, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 95, "prompt": "Commodity: Coffee. Headline: Smucker Hit by Lower Prices for Its Coffee and Peanut Butter", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 96, "prompt": "Commodity: Cotton. Headline: Lamu cotton farmers call for processing factory", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 97, "prompt": "Commodity: Cocoa. Headline: ICE: 33 May Cocoa Notices Posted, Total 1,642", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 98, "prompt": "Commodity: Sugar. Headline: This Is the Best Way To Keep Brown Sugar Soft", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 99, "prompt": "Commodity: Coffee. Headline: Daily combo of water, coffee, and tea linked to longevity", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 100, "prompt": "Commodity: Coffee. Headline: East Africa Coffee Weather - Jul 19", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 101, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 102, "prompt": "Commodity: Coffee. Headline: Drinking coffee of any type cuts risk for liver problems, study says", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 103, "prompt": "Commodity: Cocoa. Headline: Record heat rots cocoa beans threatening Ivory Coast agriculture", "response": {"type": "fundamental", "sentiment": 0.8, "confidence": 0.95}}
+{"id": 104, "prompt": "Commodity: Coffee. Headline: CFTC Disaggregated Commitments: ICE U.S. Coffee Futs/Opts", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 105, "prompt": "Commodity: Cotton. Headline: U.S. Southwest Cotton Weather - Feb 4", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 106, "prompt": "Commodity: Coffee. Headline: Could this lidless paper cup cut coffee waste?", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 107, "prompt": "Commodity: Sugar. Headline: ICE Europe White Sugar Close - Jun 3", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 108, "prompt": "Commodity: Cocoa. Headline: Cocoa Calendar - 2022 Futures, Options Dates - Feb 18", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 109, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 110, "prompt": "Commodity: Sugar. Headline: Sugar mills: UP can't pay farmers, Maharashtra mills can't pay workers", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 111, "prompt": "Commodity: Cocoa. Headline: Nigeria's Cross River State Sees Low Cocoa-Trading Volumes Due to Poor Quality Beans", "response": {"type": "fundamental", "sentiment": -0.3, "confidence": 0.75}}
+{"id": 112, "prompt": "Commodity: Sugar. Headline: Sugar Calendar - 2022 Futures, Options Dates - Nov 14", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 113, "prompt": "Commodity: Sugar. Headline: I Accidentally Discovered the Best Hack to Soften Rock-Hard Sugar in a Paper Bag", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 114, "prompt": "Commodity: Sugar. Headline: Sugar shortage likely due to delayed import process", "response": {"type": "fundamental", "sentiment": 0.6, "confidence": 0.75}}
+{"id": 115, "prompt": "Commodity: Cocoa. Headline: ICCO Cocoa Daily Price - Feb 17", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 116, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 117, "prompt": "Commodity: Cotton. Headline: Keep An Eye On Cotton Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 118, "prompt": "Commodity: Coffee. Headline: - Tata Coffee unveils first off-shore coffee production unit in Binh Duong", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 119, "prompt": "Commodity: Coffee. Headline: National Coffee Day: Where can I get free or discounted coffee?", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 120, "prompt": "Commodity: Coffee. Headline: ICE Futures U.S. Coffee Settlements - Nov 22", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 121, "prompt": "Commodity: Coffee. Headline: Export in tatters, farmers brew up own coffee brand", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 122, "prompt": "Commodity: Coffee. Headline: Six ways to drink delicious coffee every morning-even if you can't leave your house", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 123, "prompt": "Commodity: Coffee. Headline: Coffee Prices Sharply Higher as Dryness in Brazil May Curb Coffee Tree Flowering", "response": {"type": "fundamental", "sentiment": 0.7, "confidence": 0.9}}
+{"id": 124, "prompt": "Commodity: Cocoa. Headline: ICE Cocoa Warehouse Stocks -21,138 at 4,421,123 Bags", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 125, "prompt": "Commodity: Cotton. Headline: Cotton, Orange Juice Calendar-2022 Futures, Options Dates-Sep 20", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 126, "prompt": "Commodity: Sugar. Headline: Strength in Crude Oil Sparks Short Covering in Sugar", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 127, "prompt": "Commodity: Coffee. Headline: Coffee Pod & Capsule Market Research Report by Product, by Application, by Distribution Channel - Global Forecast to 2025 - Cumulative Impact of COVID-19", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 128, "prompt": "Commodity: Cotton. Headline: U.S. Export Sales and Shipments: Upland, Pima Cotton - Apr 20", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 129, "prompt": "Commodity: Cotton. Headline: Cotton Futures Mixed As New Crop Bulls Lead", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 130, "prompt": "Commodity: Coffee. Headline: Coffee board targets to produce 300,000 tons by 2026 5h ago", "response": {"type": "fundamental", "sentiment": -0.4, "confidence": 0.75}}
+{"id": 131, "prompt": "Commodity: Coffee. Headline: Achieve empowerment for women in PH coffee industry -Coffee experts", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 132, "prompt": "Commodity: Cocoa. Headline: ICE Futures U.S. Cocoa Close - Jul 7", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 133, "prompt": "Commodity: Sugar. Headline: ICE Europe White Sugar Close - Dec 2", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 134, "prompt": "Commodity: Coffee. Headline: In Turkey, your coffee comes with a side of destiny", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 135, "prompt": "Commodity: Coffee. Headline: ICE Europe Coffee,Cocoa,Sugar Volume and Open Interest - Feb 27", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 136, "prompt": "Commodity: Sugar. Headline: Sugar price surges amidst global production shifts and supply concerns", "response": {"type": "fundamental", "sentiment": 0.6, "confidence": 0.7}}
+{"id": 137, "prompt": "Commodity: Coffee. Headline: LenstoLens | Flourishing and thriving coffee economy of China and Africa", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 138, "prompt": "Commodity: Coffee. Headline: ICE-EU Coffee Gradings - Jul 9", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 139, "prompt": "Commodity: Coffee. Headline: Kenya's $15m plan to revive tea, coffee sectors.", "response": {"type": "fundamental", "sentiment": 0.3, "confidence": 0.7}}
+{"id": 140, "prompt": "Commodity: Coffee. Headline: Coffee prices rise to highest level in four years", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 141, "prompt": "Commodity: Sugar. Headline: Sugar Prices Recover Early Losses as the Dollar Declines", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 142, "prompt": "Commodity: Sugar. Headline: ICE Futures U.S. Sugar 11 Close - Apr 11", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 143, "prompt": "Commodity: Cotton. Headline: U.S. Export Sales: Upland Cotton Historical-Jan -3-", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 144, "prompt": "Commodity: Cotton. Headline: ICE Futures U.S. Cotton Close - Oct 14", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 145, "prompt": "Commodity: Arabica Coffee. Headline: Kenya's Mild Arabica Coffee Prices Rise at Auction", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 146, "prompt": "Commodity: Coffee. Headline: India's Coffee Export Surpasses USD 1 Billion. Here's Why", "response": {"type": "fundamental", "sentiment": -0.4, "confidence": 0.85}}
+{"id": 147, "prompt": "Commodity: Cotton. Headline: Wrangler\u00ae Seeks Committed Farmers for New Jean Celebrating Regeneratively Grown Cotton", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 148, "prompt": "Commodity: Coffee. Headline: Nestle's $1 Billion Investment in Sustainable Coffee Farming Is Environmentally Positive -- ESG Insight", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 149, "prompt": "Commodity: Coffee. Headline: Tapping into cold brew: Ocean Spray launches superfruit juice made from Columbian coffee and vitamin C", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 150, "prompt": "Commodity: Coffee. Headline: Scooter's Coffee\u00ae Commemorates 25th Birthday by Breaking a GUINNESS WORLD RECORDS(TM) Title for the Largest Cake Ball", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 151, "prompt": "Commodity: Sugar. Headline: India turns 'preferred' source for white sugar supply as global market turns volatile", "response": {"type": "fundamental", "sentiment": 0.3, "confidence": 0.75}}
+{"id": 152, "prompt": "Commodity: Coffee. Headline: ICE Futures U.S. Coffee Settlements - Jun 15", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 153, "prompt": "Commodity: Coffee. Headline: Africa's Roasted Coffee Market to Exhibit Slow but Steady Growth with CAGR of +1.1% by 2035", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 154, "prompt": "Commodity: Cocoa. Headline: Cocoa Prices Give Up Early Gains as Nigerian Cocoa Exports Increase", "response": {"type": "fundamental", "sentiment": -0.5, "confidence": 0.85}}
+{"id": 155, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 156, "prompt": "Commodity: Cocoa. Headline: ICE Europe Coffee,Cocoa,Sugar Volume and Open Interest - Sep 20", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 157, "prompt": "Commodity: Cocoa. Headline: Frost Risk Brings Coffee Some Relief; Cocoa Up on Supply Fears -- Market Talk", "response": {"type": "fundamental", "sentiment": 0.6, "confidence": 0.85}}
+{"id": 158, "prompt": "Commodity: Coffee. Headline: Which type of coffee maker should I buy", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 159, "prompt": "Commodity: Cotton. Headline: International demand keeps Brazilian cotton prices stable", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 160, "prompt": "Commodity: Coffee. Headline: Why Coffee Prices Are Rising", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 161, "prompt": "Commodity: Cotton. Headline: Explained: Why Do Textile And Garment Industries Want Govt To Ban Cotton Export", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.9}}
+{"id": 162, "prompt": "Commodity: Sugar. Headline: Aditya Jhunjhunwala Of Indian Sugar Mills Association Speaks On Sugar Prices | Halftime Report", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 163, "prompt": "Commodity: Cotton. Headline: China Cotton Weather - Oct 10", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 164, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 165, "prompt": "Commodity: Sugar. Headline: Sugar Calendar - 2023 Futures, Options Dates - Dec 22", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 166, "prompt": "Commodity: Sugar. Headline: SOFTS-Raw sugar futures fall nearly 3% as crude oil prices slide", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 167, "prompt": "Commodity: Cocoa. Headline: ICE Cocoa Warehouse Stocks +68,454 at 3,494,550 Bags", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 168, "prompt": "Commodity: Coffee. Headline: Rising Coffee Prices a Rude Awakening for U.S. Consumers", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 169, "prompt": "Commodity: Coffee. Headline: This airline says its new coffee was 'crafted specially' to taste better in the sky", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 170, "prompt": "Commodity: Coffee. Headline: Go Set Ready: Benson coffee shop gets town up and ready for the day", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 171, "prompt": "Commodity: Coffee. Headline: EXPLAINER: Why coffee could cost more at groceries, cafes", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 172, "prompt": "Commodity: Coffee. Headline: Visiongain Report Provides Critical Market-led Data on the $25,690mn Speciality Coffee Market", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 173, "prompt": "Commodity: Coffee. Headline: Traders ship Asian coffee to ICE exchange as shipping logjam eases", "response": {"type": "fundamental", "sentiment": -0.3, "confidence": 0.75}}
+{"id": 174, "prompt": "Commodity: Coffee. Headline: ICE Futures U.S. Coffee Close - Jul 2", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 175, "prompt": "Commodity: Sugar. Headline: AB Foods Sees a 2H Weighting of the AB Sugar Profit Recovery", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 176, "prompt": "Commodity: Cotton. Headline: Indian spinning mills begin curtailing yarn output as cotton prices soar", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.85}}
+{"id": 177, "prompt": "Commodity: Coffee. Headline: Coffee a forgotten superfood with huge medicinal potential.", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 178, "prompt": "Commodity: Sugar. Headline: Justice Department sues to halt sugar merger, says it would harm competition", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.9}}
+{"id": 179, "prompt": "Commodity: Coffee. Headline: ICE Futures U.S. Coffee Settlements - Nov 11", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 180, "prompt": "Commodity: Sugar. Headline: CAMBYA is Cutting Sugar Loads from Hazelnut & Chocolate Spreads", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 181, "prompt": "Commodity: Coffee. Headline: SOFTS-Coffee surges as funds, roasters buy the dips; sugar up", "response": {"type": "price_recap", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 182, "prompt": "Commodity: Cotton. Headline: U.S. Southeast Cotton Weather - Nov 8", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 183, "prompt": "Commodity: Sugar. Headline: High Sugar Consumption Affects Aging in Childhood Cancer Survivors", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 184, "prompt": "Commodity: Sugar. Headline: ICE White Sugar Futures Prices", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 185, "prompt": "Commodity: Coffee. Headline: Specialty Coffee Beans Expands Collection with Single Origin Colombian Coffee Beans", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 186, "prompt": "Commodity: Cotton. Headline: Low supply pushes cotton prices up in Brazil this...", "response": {"type": "fundamental", "sentiment": 0.7, "confidence": 0.85}}
+{"id": 187, "prompt": "Commodity: Sugar. Headline: Kefas approves 23-member committee to drive sugar development in Taraba", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 188, "prompt": "Commodity: Cotton. Headline: T-shirts and jeans may get more expensive as cotton prices hit 10-year high", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 189, "prompt": "Commodity: Cotton. Headline: Cotton, Orange Juice Calendar-2024 Futures, Options Dates-Dec 19", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 190, "prompt": "Commodity: Sugar. Headline: Eat less sugar: Sneaky ways labels hide added sugar in your food and how to eliminate it from your diet", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 191, "prompt": "Commodity: Cotton. Headline: Australia Cotton Weather - Dec 22", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 192, "prompt": "Commodity: Coffee. Headline: Santo Ant\u00e3o/Santa Isabel: Producers optimistic about coffee production in 2024", "response": {"type": "fundamental", "sentiment": 0.3, "confidence": 0.7}}
+{"id": 193, "prompt": "Commodity: Coffee. Headline: How to get free coffee from Westcom Credit Union and Coffee Bean & Tea Leaf", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 194, "prompt": "Commodity: Sugar. Headline: AB Foods FY20 Sugar Revenue GBP1.59B", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 195, "prompt": "Commodity: Coffee. Headline: Coffee bean supplies are dropping in US", "response": {"type": "fundamental", "sentiment": -0.4, "confidence": 0.75}}
+{"id": 196, "prompt": "Commodity: Sugar. Headline: Organic food prices could soar as US imposes import restrictions and new tariffs on specialty sugar", "response": {"type": "fundamental", "sentiment": 0.6, "confidence": 0.85}}
+{"id": 197, "prompt": "Commodity: Cotton. Headline: Global Cotton Market Procurement Intelligence Report with COVID-19 Impact Analysis | Global Forecasts, 2019-2024", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 198, "prompt": "Commodity: Cotton. Headline: China's Xinjiang achieves record cotton output in 2025", "response": {"type": "fundamental", "sentiment": -0.6, "confidence": 0.9}}
+{"id": 199, "prompt": "Commodity: Sugar. Headline: Study links excessive sugar intake to unhealthy fat deposits", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}
+{"id": 200, "prompt": "Commodity: Sugar. Headline: UPDATE 1-AB Foods earnings held back by sugar", "response": {"type": "boilerplate", "sentiment": 0.0, "confidence": 0.95}}

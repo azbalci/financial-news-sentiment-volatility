@@ -1,0 +1,11 @@
+,median_per_bday,mean_per_bday,coverage_pct_bdays,news_vol_pass,n_obs,price_pass,eligible,selected
+Brent,1214.0,1404.9,100.0,True,1763,True,True,False
+Gold,544.0,568.0,100.0,True,1762,True,True,False
+Coffee,58.0,72.5,100.0,True,1763,True,True,True
+Sugar,46.0,53.0,100.0,True,1763,True,True,True
+Lithium,35.0,66.4,82.3,True,0,False,False,False
+Cotton,29.0,32.2,100.0,True,1763,True,True,True
+Cocoa,22.0,26.5,99.9,True,1762,True,True,True
+Palladium,10.0,14.5,99.3,True,1761,True,True,False
+Lumber,9.0,11.0,97.2,True,1100,True,True,False
+Orange juice,2.0,3.9,92.1,False,1763,True,False,False
